@@ -1,0 +1,50 @@
+# Uma frase de detecção mais descritiva por classe + descrição visual detalhada
+# (a descrição entra no prompt dos modelos de linguagem; o Moondream usa a frase de detecção).
+# Descrições baseadas nos recortes do gabarito manual.
+texto: T2-descritivo
+descricao: Prompts descritivos com detalhes visuais de cada classe, como aparecem no gabarito.
+original: false
+area_minima: 0.001
+classes:
+  - id: 0
+    nome: agua_servida
+    pergunta: "Is there a puddle of muddy or dirty standing water on the street or in the gutter? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["puddle of muddy standing water on the street"]
+    descricao: "Standing or slowly flowing dirty water on the road surface, in the gutter or next to the curb, usually forming brown or gray puddles on dirt or asphalt roads."
+  - id: 1
+    nome: buraco_na_rua
+    pergunta: "Is there a pothole or a hole in the road surface? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["pothole or hole in the road surface"]
+    descricao: "A hole, depression or broken patch in the road surface, on asphalt or on unpaved dirt roads, with cracked or crumbled edges and sometimes filled with water."
+  - id: 2
+    nome: entulho_de_construcao
+    pergunta: "Is there a pile of broken bricks, demolition rubble or dumped dirt on the sidewalk, street or vacant lot? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["pile of broken bricks and demolition rubble"]
+    descricao: "A heap of construction or demolition waste dumped on the sidewalk, street or vacant lot: broken bricks, concrete chunks, tiles, mixed debris or piles of dirt."
+  - id: 3
+    nome: galhada
+    pergunta: "Is there a pile of cut tree branches, palm leaves or dry leaves left on the sidewalk or street? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["pile of cut tree branches and dry leaves"]
+    descricao: "A pile of cut tree branches, palm leaves, trimmed vegetation or dry leaves left on the sidewalk, curb or street. Living plants and bushes are not included."
+  - id: 4
+    nome: lixo_local_inapropriado
+    pergunta: "Are there garbage bags or household trash left on the ground, sidewalk or next to a pole? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["garbage bags and household trash on the ground"]
+    descricao: "Garbage bags, often black plastic, household waste, boxes or discarded objects left on the ground, on the sidewalk or next to poles and walls, outside of a proper bin."
+  - id: 5
+    nome: placa_irregular
+    pergunta: "Is there a traffic sign or street name sign that is tilted, bent or damaged? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["tilted or damaged traffic sign on a pole"]
+    descricao: "A traffic sign or street name sign on a pole that is tilted, bent, damaged or installed in an improper place. The box includes the sign plate and its pole."
+  - id: 6
+    nome: sobra_de_construcao
+    pergunta: "Is there a pile of sand, gravel, stacked bricks or other construction materials stored on the street or sidewalk? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["pile of sand, gravel or stacked bricks for construction"]
+    descricao: "Construction materials stored on the street or sidewalk: piles of sand or gravel, stacked new bricks or blocks, sometimes covered with a plastic sheet, near buildings under construction."

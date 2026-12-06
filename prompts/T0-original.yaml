@@ -1,0 +1,28 @@
+# Cópia fiel dos prompts de src/anotar_moondream.py (original), mapeados para os IDs do gabarito.
+# Ela usava 4 classes: buraco (1), entulho (2, que no trabalho original também cobria sobra), galhada (3), lixo (4).
+# Erros originais mantidos de propósito (ex.: vírgula solta e "vegetetation" em galhada).
+texto: T0-original
+descricao: Linha de base — prompts e pipeline originais original, sem correções.
+original: true
+area_minima: 0.001
+classes:
+  - id: 1
+    nome: buraco_na_rua
+    pergunta: "Is there a pothole in the road?"
+    aprovar_se: "yes"
+    deteccao: ["pothole"]
+  - id: 2
+    nome: entulho_de_construcao
+    pergunta: "Is there a pile of loose construction debris on the ground, such as broken bricks, rubble, broken concrete, sand or gravel?"
+    aprovar_se: "yes"
+    deteccao: ["rubble pile"]
+  - id: 3
+    nome: galhada
+    pergunta: "Is there a pile of tree branches or dry leaves?"
+    aprovar_se: "yes"
+    deteccao: ["pile of, dry leaves, tree branches or cut vegetetation"]
+  - id: 4
+    nome: lixo_local_inapropriado
+    pergunta: "Are there trash bags or household waste on the ground or sidewalk?"
+    aprovar_se: "yes"
+    deteccao: ["trash on the ground"]

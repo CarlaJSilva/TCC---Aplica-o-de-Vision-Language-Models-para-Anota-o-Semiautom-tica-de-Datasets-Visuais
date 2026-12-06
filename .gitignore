@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Segredos
+.env
+
+# Dados (imagens contêm pessoas e placas de veículos: não publicar)
+dados/**/images/
+dados/**/*.jpg
+dados/**/*.jpeg
+dados/**/*.png
+dados/DS-01-*/
+
+# Saídas pesadas dos experimentos
+experimentos/**/brutos.jsonl
+experimentos/**/treino/
+experimentos/**/dados/
+modelos/*
+!modelos/.gitkeep
+*.pt
+*.pth
+runs/
+
+# Sistema
+.DS_Store

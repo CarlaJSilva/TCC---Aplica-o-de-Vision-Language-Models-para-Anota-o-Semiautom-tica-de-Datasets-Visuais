@@ -1,0 +1,42 @@
+# Vários prompts curtos por classe (subtipos visuais); as caixas de todos os subtipos são unidas
+# na mesma classe. Mesmas perguntas do T1-corrigido.
+texto: T3-subtipos
+descricao: Subtipos visuais curtos por classe, unidos na mesma classe.
+original: false
+area_minima: 0.001
+classes:
+  - id: 0
+    nome: agua_servida
+    pergunta: "Is there a puddle of standing water on the street? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["puddle of water", "muddy puddle", "wet patch on the road"]
+  - id: 1
+    nome: buraco_na_rua
+    pergunta: "Is there a pothole in the road? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["pothole", "hole in the road", "broken asphalt"]
+  - id: 2
+    nome: entulho_de_construcao
+    pergunta: "Is there a pile of construction rubble or demolition debris on the ground? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["pile of rubble", "broken bricks", "pile of debris", "pile of dirt"]
+  - id: 3
+    nome: galhada
+    pergunta: "Is there a pile of cut tree branches or dry leaves on the ground? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["pile of branches", "dry leaves", "cut palm leaves", "pile of cut vegetation"]
+  - id: 4
+    nome: lixo_local_inapropriado
+    pergunta: "Are there trash bags or household garbage on the ground or sidewalk? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["garbage bag", "trash on the ground", "litter"]
+  - id: 5
+    nome: placa_irregular
+    pergunta: "Is there a tilted, bent or damaged traffic sign? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["traffic sign", "street name sign", "tilted sign"]
+  - id: 6
+    nome: sobra_de_construcao
+    pergunta: "Is there a pile of construction materials, such as sand, gravel or stacked bricks, on the street or sidewalk? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["pile of sand", "pile of gravel", "stacked bricks", "covered pile of materials"]

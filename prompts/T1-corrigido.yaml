@@ -1,0 +1,44 @@
+# Mesma estrutura do pipeline original (pergunta → detecção, uma frase curta por classe), com correções:
+# - pergunta termina pedindo yes/no (a resposta dela era lida com startswith("yes"));
+# - textos sem erros de digitação; entulho sem "sand or gravel" (ruas de terra/cascalho);
+# - sobra de construção separada de entulho; prompts novos para água servida e placa irregular.
+texto: T1-corrigido
+descricao: Pipeline original com prompts corrigidos e as 7 classes.
+original: false
+area_minima: 0.001
+classes:
+  - id: 0
+    nome: agua_servida
+    pergunta: "Is there a puddle of standing water on the street? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["puddle of water"]
+  - id: 1
+    nome: buraco_na_rua
+    pergunta: "Is there a pothole in the road? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["pothole"]
+  - id: 2
+    nome: entulho_de_construcao
+    pergunta: "Is there a pile of construction rubble or demolition debris on the ground? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["pile of rubble"]
+  - id: 3
+    nome: galhada
+    pergunta: "Is there a pile of cut tree branches or dry leaves on the ground? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["pile of tree branches"]
+  - id: 4
+    nome: lixo_local_inapropriado
+    pergunta: "Are there trash bags or household garbage on the ground or sidewalk? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["trash on the ground"]
+  - id: 5
+    nome: placa_irregular
+    pergunta: "Is there a tilted, bent or damaged traffic sign? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["traffic sign"]
+  - id: 6
+    nome: sobra_de_construcao
+    pergunta: "Is there a pile of construction materials, such as sand, gravel or stacked bricks, on the street or sidewalk? Answer only yes or no."
+    aprovar_se: "yes"
+    deteccao: ["pile of construction materials"]
